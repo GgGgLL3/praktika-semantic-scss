@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Ксения Ушатова</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">KseniaDev</a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">Обо мне</a></li>
+          <li><a href="#skills" class="nav__link">Навыки</a></li>
+          <li><a href="#projects" class="nav__link">Проекты</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+          <span class="theme-toggle__icon">🌙</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Привет, я <span>Ксения</span></h1>
+          <p class="hero__subtitle">Frontend-разработчик. Создаю современные, быстрые и удобные интерфейсы.</p>
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">Мои проекты</a>
+            <a href="#contact" class="btn btn--outline">Связаться</a>
+          </div>
+        </div>
+        <figure class="hero__image">
+          <div class="hero__placeholder">👨‍💻</div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section__title">Обо мне</h2>
+        <div class="about__grid">
+          <article class="about__text">
+            <p>Я изучаю веб-разработку и увлекаюсь созданием адаптивных интерфейсов. Люблю чистый код, семантическую вёрстку и современные инструменты.</p>
+            <p>В свободное время изучаю JavaScript, анимации и работаю над pet-проектами.</p>
+          </article>
+          <aside class="about__info">
+            <ul>
+              <li><strong>Город:</strong> Санкт-Петербург</li>
+              <li><strong>Опыт:</strong> Учебные проекты</li>
+              <li><strong>Стек:</strong> HTML, CSS/SCSS, JS</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section__title">Навыки</h2>
+        <div class="skills__grid">
+          <article class="skill-card">
+            <h3>HTML5</h3>
+            <p>Семантическая вёрстка, доступность</p>
+          </article>
+          <article class="skill-card">
+            <h3>CSS / SCSS</h3>
+            <p>Адаптив, препроцессоры, анимации</p>
+          </article>
+          <article class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Интерактивность, DOM, базовый ES6+</p>
+          </article>
+          <article class="skill-card">
+            <h3>Адаптив</h3>
+            <p>Mobile-first, гибкие сетки</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section__title">Проекты</h2>
+        <div class="projects__grid">
+          <article class="project-card">
+            <h3>Лендинг коворкинга</h3>
+            <p>Адаптивный сайт с формой записи</p>
+            <a href="#" class="project-card__link">Подробнее →</a>
+          </article>
+          <article class="project-card">
+            <h3>Портфолио</h3>
+            <p>Личный сайт на семантическом HTML + SCSS</p>
+            <a href="#" class="project-card__link">Подробнее →</a>
+          </article>
+          <article class="project-card">
+            <h3>Todo-приложение</h3>
+            <p>Интерактивный список задач на чистом JS</p>
+            <a href="#" class="project-card__link">Подробнее →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2 class="section__title">Частые вопросы</h2>
+        <div class="accordion">
+          <div class="accordion__item">
+            <button class="accordion__header">Какие технологии вы используете?</button>
+            <div class="accordion__content">
+              <p>HTML5, SCSS, JavaScript. Также знакома с основами Git и адаптивной вёрстки.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__header">Можно ли заказать сайт?</button>
+            <div class="accordion__content">
+              <p>Да, я открыта к учебным и небольшим коммерческим проектам. Напишите через форму ниже.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__header">Сколько времени занимает разработка?</button>
+            <div class="accordion__content">
+              <p>Простой лендинг — от нескольких дней. Всё зависит от объёма и сложности.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section__title">Связаться со мной</h2>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" required placeholder="Ваше имя">
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="example@mail.com">
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Ваше сообщение..."></textarea>
+            <span class="error-message"></span>
+          </div>
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <p class="form-status" id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Ксения Ушатова. Учебный проект.</p>
+      <p>Сделано с использованием семантического HTML и SCSS</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
